@@ -26,7 +26,7 @@ Nine Men's Morris is a timeless board game that embodies strategy and deep think
  - Alpha-Beta Pruning to improve efficiency.
  - Genetic Algorithms for evolving strategies.
  - Fuzzy Logic to evaluate player performance.
-- **Create** a user-friendly interface.
+- Create a user-friendly interface.
 - Provide a challenging and enjoyable gameplay experience.
 
 ## 🌟 App Features
@@ -38,7 +38,7 @@ Our digital Nine Men's Morris game includes:
 - **User Feedback**: Fuzzy Logic-based evaluation displayed at the end of the game.
 - **Detailed Rules**: Accurate handling of Setup and Regular phases, mills, and game conclusion scenarios.
 
-### Core Functionalities:
+**Core Functionalities**:
 - Strategic move decisions by AI using Minimax and Alpha-Beta pruning.
 - Genetic Algorithms refining gameplay in the Regular phase.
 - Player performance evaluation with Fuzzy Logic.
