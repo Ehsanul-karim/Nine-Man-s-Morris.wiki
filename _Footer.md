@@ -1,1 +1,1 @@
-#Author's [Ehsanul karim](https://github.com/Ehsanul-karim) & [Afiat Khan Tahsin](https://github.com/afiat47)
+#Author's [Ehsanul Karim](https://github.com/Ehsanul-karim) & [Afiat Khan Tahsin](https://github.com/afiat47)
