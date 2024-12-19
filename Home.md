@@ -60,11 +60,10 @@ The project design emphasizes flexibility for future updates. Below are key comp
 ## 🌟 Pages
 
 ***
-* [Flow Diagram]()
-* [Class Diagram]()
-* [AI Algorithms]()
-* [Project Videos]()
-* [Documentation]()
+* [Flow Diagram](https://github.com/Ehsanul-karim/Nine-Man-s-Morris/wiki/Flow-Diagram)
+* [Class Diagram](https://github.com/Ehsanul-karim/Nine-Man-s-Morris/wiki/Class-Diagram)
+* [AI Algorithm](https://github.com/Ehsanul-karim/Nine-Man-s-Morris/wiki/AI-Algorithm)
+* [Project Demonstration](https://github.com/Ehsanul-karim/Nine-Man-s-Morris/wiki/Project-Demonstration)
 
 ## 🌟 References 
 
