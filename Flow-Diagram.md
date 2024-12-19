@@ -1,0 +1,3 @@
+The project’s operation consists of multiple steps. The flow diagram, as shown in the below Figure, provides a visual breakdown of the various stages in the game's decision-making process, which helps us to understand the system's inner workings and the interactions between different components.
+
+<img src="https://github.com/Ehsanul-karim/Nine-Man-s-Morris/blob/main/flow%20diagram%20nine%20man%20morris.png" height="500px">
