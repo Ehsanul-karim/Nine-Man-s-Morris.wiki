@@ -66,3 +66,12 @@ The project design emphasizes flexibility for future updates. Below are key comp
 * [Project Videos]()
 * [Documentation]()
 
+## 🌟 References 
+
+- [Game theory — Minimax. This article will be a bit different… | by NerdzLab | Towards Data Science](https://towardsdatascience.com/game-theory-minimax-f84ee6e4ae6e)
+- [Genetic Algorithms - GeeksforGeeks](https://www.geeksforgeeks.org/genetic-algorithms/)
+- [Fuzzy Logic: Definition, Meaning, Examples, and History (investopedia.com)](https://www.investopedia.com/terms/f/fuzzy-logic.asp#:~:text=Fuzzy%20logic%20is%20a%20set,from%20this%20kind%20of%20data.)
+- [The Rules of Nine Mens Morris / Merrills / Mill / Merels (mastersofgames.com)](https://www.mastersofgames.com/rules/morris-rules.htm?srsltid=AfmBOopb_phEilGCsxzu0B5c7vmMENtu1Ra-szEdqMWjEKIaIcSxIxIk)
+
+## 🌟 Honorable Mention
+| Md. Shahidul Salim | Most. Kaniz Fatema Isha |
